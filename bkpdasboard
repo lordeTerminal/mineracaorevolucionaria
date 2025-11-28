@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Data Mining - Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+    .dashboard-header {
+        background: linear-gradient(135deg, #0078D7 0%, #1E477E 100%);
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+    .btn-action {
+        margin: 10px;
+        padding: 15px 25px;
+        border-radius: 8px;
+        transition: transform 0.2s;
+    }
+    .btn-action:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .icon-bar {
+        background: #f8f9fa;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+    .icon-bar a {
+        margin: 0 15px;
+        font-size: 24px;
+        color: #2D5F8A;
+        transition: color 0.3s;
+    }
+    .icon-bar a:hover {
+        color: #0078D7;
+    }
+</style>
+</head>
+<body>
+<div class="w3-container">
+  <div class="dashboard-header w3-center">
+    <h1><i class="fa fa-cube"></i> Ferramenta de Mineração - Grandes Momentos!</h1>
+    <h3>Dashboard de <?php echo $_SESSION['user_name']; ?></h3>
+  </div>
+
+  <div class="icon-bar w3-center">
+    <a href="dashboard.php" title="Home"><i class="fa fa-home"></i></a>
+    <a href="desviopadrao.php" title="Análise"><i class="fa fa-search"></i></a>
+    <a href="dados.php" title="Dados"><i class="fa fa-database"></i></a>
+    <a href="raw.php" title="Dados Crus"><i class="fa fa-code"></i></a>
+    <a href="logout.php" title="Sair"><i class="fa fa-sign-out-alt"></i></a>
+  </div>
+
+  <div class="w3-row-padding w3-center">
+    <div class="w3-third">
+      <button class="w3-btn w3-blue w3-xlarge btn-action w3-block">
+        <a href="dados.php" style="text-decoration:none; color:white;">
+          <i class="fa fa-database"></i><br>Ver Dados
+        </a>
+      </button>
+    </div>
+    
+    <div class="w3-third">
+      <button class="w3-btn w3-green w3-xlarge btn-action w3-block">
+        <a href="raw.php" style="text-decoration:none; color:white;">
+          <i class="fa fa-code"></i><br>Dados Puros
+        </a>
+      </button>
+    </div>
+    
+    <div class="w3-third">
+      <button class="w3-btn w3-orange w3-xlarge btn-action w3-block">
+        <a href="desviopadrao.php" style="text-decoration:none; color:white;">
+          <i class="fa fa-chart-line"></i><br>Desvio Padrão
+        </a>
+      </button>
+    </div>
+  </div>
+
+  <div class="w3-center" style="margin-top: 30px;">
+    <button class="w3-btn w3-red w3-xlarge btn-action">
+      <a href="logout.php" style="text-decoration:none; color:white;">
+        <i class="fa fa-sign-out-alt"></i> Sair do Sistema
+      </a>
+    </button>
+  </div>
+</div>
+</body>
+</html>
